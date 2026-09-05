@@ -96,7 +96,7 @@
             display-name = "SYMB";
             bindings = <
 
-&kp RET    &kp EXCL       &kp AT           &kp HASH          &kp DLLR         &kp PRCN           &kp CARET  &kp AMPS    &kp STAR   &kp MINUS &kp UNDER   &kp DEL 
+&kp RET    &kp EXCL       &kp AT           &kp HASH          &kp DLLR         &kp PRCN           &kp CARET  &kp AMPS    &kp STAR   &kp MINUS &kp UNDER   &kp DEL
 &kp LBRC   &hml LGUI LBKT &hml LALT LPAR   &hml LCTRL RPAR   &hml LSHIFT RBKT &kp RBRC           &trans     &trans      &trans     &trans    &trans      &kp PLUS
 &kp CAPS   &kp F20        &kp C_MUTE       &kp C_VOL_DN      &kp C_VOL_UP     &kp PSCRN          &kp INS    &kp LEFT    &kp UP     &kp DOWN  &kp RIGHT   &kp EQUAL
 
