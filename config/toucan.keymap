@@ -39,9 +39,14 @@
 
     conditional_layers {
         compatible = "zmk,conditional-layers";
-        tri_layer {
+        layer6 {
+            if-layers = <2 5>;
+            then-layer = <6>;
+        };
+
+        layer4 {
             if-layers = <1 2>;
-            then-layer = <3>;
+            then-layer = <4>;
         };
     };
 
@@ -53,20 +58,20 @@
             bindings = <
 
 &kp ESC   &kp Q       &kp W        &kp E        &kp R         &kp T        &kp Y     &kp U         &kp I        &kp O         &kp P          &kp BSPC 
-&kp GRAVE &hml LGUI A &hml LALT S  &hml LCTRL D &hml LSHIFT F &kp G        &ltm 4 H  &hmr RSHIFT J &hmr RCTRL K &hmr RALT L   &hmr RGUI SEMI &kp SQT
+&kp GRAVE &hml LGUI A &hml LALT S  &hml LCTRL D &hml LSHIFT F &kp G        &ltm 7 H  &hmr RSHIFT J &hmr RCTRL K &hmr RALT L   &hmr RGUI SEMI &kp SQT
 &kp TAB   &kp Z       &kp X        &kp C        &kp V         &kp B        &kp N     &kp M         &kp COMMA    &kp DOT       &kp FSLH       &kp BSLH
                 
-&kp LCTRL      &mo 1       &kp SPACE     &kp RET     &mo 1       &mo 2
+&kp LCTRL      &mo 2       &kp SPACE     &kp RET     &mo 1       &mo 5
 
             >;
         };
 
-        symb1 {
-            display-name = "SYMB";
+        symbl1 {
+            display-name = "SYMBL";
             bindings = <
 
-&kp RET    &kp EXCL       &kp AT           &kp HASH          &kp DLLR         &kp PRCNT          &kp CARET  &kp AMPS    &kp STAR   &kp MINUS &kp UNDER   &kp DEL 
-&kp LBRC   &hml LGUI LBKT &hml LALT LPAR   &hml LCTRL RPAR   &hml LSHIFT RBKT &kp RBRC           &tog 4     &trans      &trans     &trans    &trans      &kp PLUS
+&kp RET    &kp EXCL       &kp AT           &kp HASH          &kp DLLR         &kp PRCNT          &kp N6     &kp N7      &kp N8     &kp N9    &kp N0      &kp DEL 
+&kp LBRC   &hml LGUI LBKT &hml LALT LPAR   &hml LCTRL RPAR   &hml LSHIFT RBKT &kp RBRC           &tog 7     &caps_word  &trans     &trans    &trans      &kp PLUS
 &kp CAPS   &kp F20        &kp C_MUTE       &kp C_VOL_DN      &kp C_VOL_UP     &kp PSCRN          &kp INS    &kp LEFT    &kp UP     &kp DOWN  &kp RIGHT   &kp EQUAL
 
 &trans        &trans     &kp BSPC        &kp DEL    &trans     &trans 
@@ -74,7 +79,46 @@
             >;
         };
 
-        fnct2 {
+        symbr2 {
+            display-name = "SYMBR";
+            bindings = <
+
+&kp RET    &kp N1         &kp N2           &kp N3            &kp N4           &kp N5             &kp CARET  &kp AMPS    &kp STAR   &kp MINUS &kp UNDER   &kp DEL 
+&kp LBRC   &hml LGUI LBKT &hml LALT LPAR   &hml LCTRL RPAR   &hml LSHIFT RBKT &kp RBRC           &trans     &trans      &trans     &trans    &trans      &kp PLUS
+&kp CAPS   &kp F20        &kp C_MUTE       &kp C_VOL_DN      &kp C_VOL_UP     &kp PSCRN          &kp INS    &kp LEFT    &kp UP     &kp DOWN  &kp RIGHT   &kp EQUAL
+
+&trans        &trans     &kp BSPC        &kp DEL    &trans     &trans 
+
+            >;
+        };
+
+        symbr3 {
+            display-name = "SYMB";
+            bindings = <
+
+&kp RET    &kp EXCL       &kp AT           &kp HASH          &kp DLLR         &kp PRCN           &kp CARET  &kp AMPS    &kp STAR   &kp MINUS &kp UNDER   &kp DEL 
+&kp LBRC   &hml LGUI LBKT &hml LALT LPAR   &hml LCTRL RPAR   &hml LSHIFT RBKT &kp RBRC           &trans     &trans      &trans     &trans    &trans      &kp PLUS
+&kp CAPS   &kp F20        &kp C_MUTE       &kp C_VOL_DN      &kp C_VOL_UP     &kp PSCRN          &kp INS    &kp LEFT    &kp UP     &kp DOWN  &kp RIGHT   &kp EQUAL
+
+&trans        &trans     &kp BSPC        &kp DEL    &trans     &trans 
+
+            >;
+        };
+
+        num4 {
+            display-name = "NUMT";
+            bindings = <
+
+&kp RET    &kp N1         &kp N2           &kp N3            &kp N4           &kp N5             &kp N6     &kp N7      &kp N8     &kp N9    &kp N0      &kp DEL  
+&kp LBRC   &hml LGUI LBKT &hml LALT LPAR   &hml LCTRL RPAR   &hml LSHIFT RBKT &kp RBRC           &trans     &trans      &trans     &trans    &trans      &kp PLUS
+&kp CAPS   &kp F20        &kp C_MUTE       &kp C_VOL_DN      &kp C_VOL_UP     &kp PSCRN          &kp INS    &kp LEFT    &kp UP     &kp DOWN  &kp RIGHT   &kp EQUAL
+
+&trans        &trans     &kp BSPC        &kp DEL    &trans     &trans 
+
+            >;
+        };
+
+        fnct5 {
             display-name = "FNCT";
             bindings = <
              
@@ -87,7 +131,7 @@
             >;
         }; 
 
-        ctrl3 {
+        ctrl6 {
             display-name = "CTRL";
             bindings = <
 
@@ -100,12 +144,12 @@
             >;
         };
 
-        num4 {
+        num7 {
             display-name = "NUM";
             bindings = <
 
-&kp RET     &kp FSLH      &kp N7        &kp N8        &kp N9        &kp MINUS        &none     &none        &none      &none      &none      &trans
-&kp EQUAL   &kp STAR      &kp N4        &kp N5        &kp N6        &kp PLUS         &tog 4    &kp RSHIFT   &kp RCTRL  &kp RALT   &kp RGUI   &none
+&kp RET     &kp STAR      &kp N7        &kp N8        &kp N9        &kp MINUS        &none     &none        &none      &none      &none      &trans
+&kp PRCNT   &kp FSLH      &kp N4        &kp N5        &kp N6        &kp PLUS         &tog 7    &kp RSHIFT   &kp RCTRL  &kp RALT   &kp RGUI   &none
 &kp EQUAL   &kp COMMA     &kp N1        &kp N2        &kp N3        &kp DOT          &none     &kp LEFT     &kp UP     &kp DOWN   &kp RIGHT  &none
 
 &kp N0   &kp BSPC    &trans          &trans    &trans    &trans
@@ -113,7 +157,7 @@
             >;
         };
         
-        mouse5 {
+        mouse8 {
             display-name = "MOU";
             bindings = <
 
