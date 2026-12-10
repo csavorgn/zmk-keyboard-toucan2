@@ -40,7 +40,7 @@
     conditional_layers {
         compatible = "zmk,conditional-layers";
         layer6 {
-            if-layers = <2 5>;
+            if-layers = <4 5>;
             then-layer = <6>;
         };
 
@@ -61,7 +61,7 @@
 &kp GRAVE &hml LGUI A &hml LALT S  &hml LCTRL D &hml LSHIFT F &kp G        &ltm 7 H  &hmr RSHIFT J &hmr RCTRL K &hmr RALT L   &hmr RGUI SEMI &kp SQT
 &kp TAB   &kp Z       &kp X        &kp C        &kp V         &kp B        &kp N     &kp M         &kp COMMA    &kp DOT       &kp FSLH       &kp BSLH
                 
-&kp LCTRL      &mo 2       &kp SPACE     &kp RET     &mo 1       &mo 5
+&kp LCTRL      &mo 4       &kp SPACE     &kp RET     &mo 3       &mo 5
 
             >;
         };
@@ -111,7 +111,7 @@
 
 &kp RET    &kp N1         &kp N2           &kp N3            &kp N4           &kp N5             &kp N6     &kp N7      &kp N8     &kp N9    &kp N0      &kp DEL  
 &kp LBRC   &hml LGUI LBKT &hml LALT LPAR   &hml LCTRL RPAR   &hml LSHIFT RBKT &kp RBRC           &trans     &trans      &trans     &trans    &trans      &kp PLUS
-&kp CAPS   &kp F20        &kp C_MUTE       &kp C_VOL_DN      &kp C_VOL_UP     &kp PSCRN          &kp INS    &kp LEFT    &kp UP     &kp DOWN  &kp RIGHT   &kp EQUAL
+&kp CAPS   &kp F20        &kp C_MUTE       &kp C_VOL_DN      &kp C_VOL_UP     &kp PSCRN          &kp INS    &kp HOME    &kp PG_UP  &kp PG_DN &kp END     &kp EQUAL
 
 &trans        &trans     &kp BSPC        &kp DEL    &trans     &trans 
 
