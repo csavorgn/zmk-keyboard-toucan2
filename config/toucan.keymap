@@ -44,10 +44,10 @@
             then-layer = <6>;
         };
 
-        layer4 {
-            if-layers = <1 2>;
-            then-layer = <4>;
-        };
+//        layer4 {
+//            if-layers = <1 2>;
+//            then-layer = <4>;
+//        };
     };
 
     keymap {
