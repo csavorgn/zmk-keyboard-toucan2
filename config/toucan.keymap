@@ -100,7 +100,7 @@
 &kp LBRC   &hml LGUI LBKT &hml LALT LPAR   &hml LCTRL RPAR   &hml LSHIFT RBKT &kp RBRC           &tog 7     &caps_word  &trans     &trans    &trans      &kp PLUS
 &kp CAPS   &kp F20        &kp C_MUTE       &kp C_VOL_DN      &kp C_VOL_UP     &kp PSCRN          &kp INS    &kp LEFT    &kp UP     &kp DOWN  &kp RIGHT   &kp EQUAL
 
-&trans        &trans     &kp BSPC        &kp DEL    &trans     &trans 
+&kp LGUI      &trans     &kp BSPC        &kp DEL    &trans     &trans 
 
             >;
         };
