@@ -39,9 +39,9 @@
 
     conditional_layers {
         compatible = "zmk,conditional-layers";
-        layer5 {
-            if-layers = <3 4>;
-            then-layer = <5>;
+        layer4 {
+            if-layers = <2 3>;
+            then-layer = <4>;
         };
     };
 
@@ -54,31 +54,21 @@
 &kp ESC   &kp Q       &kp W        &kp E        &kp R         &kp T        &kp Y     &kp U         &kp I        &kp O         &kp P          &kp BSPC 
 &kp GRAVE &hml LGUI A &hml LALT S  &hml LCTRL D &hml LSHIFT F &kp G        &ltm 6 H  &hmr RSHIFT J &hmr RCTRL K &hmr RALT L   &hmr RGUI SEMI &kp SQT
 &kp TAB   &kp Z       &kp X        &kp C        &kp V         &kp B        &kp N     &kp M         &kp COMMA    &kp DOT       &kp FSLH       &kp BSLH
-                   &kp LCTRL      &mo 3       &kp SPACE     &kp RET     &mo 2       &mo 4
+                   &kp LCTRL      &mo 2       &kp SPACE     &kp RET     &mo 1       &mo 3
             >;
         };
 
-        mouse1 {
-            display-name = "MOU";
-            bindings = <
-&trans &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &trans
-                   &mkp MCLK &mkp LCLK &mkp RCLK           &mkp LCLK &mkp RCLK &mkp MCLK
-            >;
-        };
-
-        symbl2  {
+        symbl1  {
             display-name = "SYMB";
             bindings = <
 &kp RET    &kp EXCL       &kp AT           &kp HASH          &kp DLLR         &kp PRCNT          &kp CARET  &kp AMPS    &kp STAR   &kp MINUS &kp UNDER   &kp DEL
-&kp LBRC   &hml LGUI LBKT &hml LALT LPAR   &hml LCTRL RPAR   &hml LSHIFT RBKT &kp RBRC           &tog 6     &caps_word  &trans     &trans    &trans      &kp PLUS
+&kp LBRC   &hml LGUI LBKT &hml LALT LPAR   &hml LCTRL RPAR   &hml LSHIFT RBKT &kp RBRC           &tog 5     &caps_word  &trans     &trans    &trans      &kp PLUS
 &kp CAPS   &kp F20        &kp C_MUTE       &kp C_VOL_DN      &kp C_VOL_UP     &kp PSCRN          &kp INS    &kp LEFT    &kp UP     &kp DOWN  &kp RIGHT   &kp EQUAL
                    &kp LGUI      &trans     &kp BSPC        &kp DEL    &trans     &trans 
             >;
         };
 
-        num3 {
+        num2 {
             display-name = "NUMT";
             bindings = <
 &kp RET    &kp N1         &kp N2           &kp N3            &kp N4           &kp N5             &kp N6     &kp N7      &kp N8     &kp N9    &kp N0      &kp DEL  
@@ -88,7 +78,7 @@
             >;
         };
 
-        fnct4 {
+        fnct3 {
             display-name = "FNCT";
             bindings = <
 &kp LA(F4) &kp F1     &kp F2       &kp F3            &kp F4           &kp F5            &kp F6     &kp F7      &kp F8     &kp F9     &kp F10        &trans
@@ -98,7 +88,7 @@
             >;
         }; 
 
-        ctrl5 {
+        ctrl4 {
             display-name = "CTRL";
             bindings = <
 &bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4         &trans    &out OUT_USB &trans     &trans     &trans     &sys_reset
@@ -108,14 +98,25 @@
             >;
         };
 
-        num6 {
+        num5 {
             display-name = "NUM";
             bindings = <
 &kp RET     &kp STAR      &kp N7        &kp N8        &kp N9        &kp MINUS        &none     &none        &none      &none      &none      &trans
-&kp PRCNT   &kp FSLH      &kp N4        &kp N5        &kp N6        &kp PLUS         &tog 6    &kp RSHIFT   &kp RCTRL  &kp RALT   &kp RGUI   &none
+&kp PRCNT   &kp FSLH      &kp N4        &kp N5        &kp N6        &kp PLUS         &tog 5    &kp RSHIFT   &kp RCTRL  &kp RALT   &kp RGUI   &none
 &kp EQUAL   &kp COMMA     &kp N1        &kp N2        &kp N3        &kp DOT          &none     &kp LEFT     &kp UP     &kp DOWN   &kp RIGHT  &none
                    &kp N0   &kp BSPC    &trans          &trans    &trans    &trans
             >;
         };
+
+        mouse6 {
+            display-name = "MOU";
+            bindings = <
+&trans &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans           &trans &trans &trans &trans &trans &trans
+                   &mkp MCLK &mkp LCLK &mkp RCLK           &mkp LCLK &mkp RCLK &mkp MCLK
+            >;
+        };
+
     };
 };
