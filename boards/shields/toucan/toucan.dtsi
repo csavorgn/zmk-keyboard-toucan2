@@ -115,7 +115,7 @@
             #input-processor-cells = <0>;
 
             codes = <INPUT_BTN_TOUCH>;      // watch for the 'touch' pseudo button
-            bindings  = <&mo 8>;            // Activate Layer 8 while held &mo 8()
+            bindings  = <&mo 1>;            // Activate Layer 1 while held &mo 1()
         };
 
         swipe_button_mapper: swipe_button_mapper {
